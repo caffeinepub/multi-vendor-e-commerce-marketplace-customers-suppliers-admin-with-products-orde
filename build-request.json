@@ -1,0 +1,56 @@
+{
+  "kind": "build_request",
+  "title": "Rename platform from 'Vendora' to 'LeeMarket'",
+  "projectName": "LeeMarket",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Replace all occurrences of the name 'Vendora' with 'LeeMarket' across all frontend files, including page titles, headings, navigation bars, footers, meta tags, and any visible UI text.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Change name of the platform/app from 'Vendora' to 'LeeMarket'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No visible instance of 'Vendora' remains anywhere in the UI.",
+        "The browser tab title, header logo/name, and footer all display 'LeeMarket'.",
+        "All page headings and onboarding/welcome text that referenced 'Vendora' now reference 'LeeMarket'."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Replace all occurrences of 'Vendora' with 'LeeMarket' in backend Motoko source files (main.mo, migration.mo), including any string literals, comments, or identifiers that reference the old platform name.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Change name of the platform/app from 'Vendora' to 'LeeMarket'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No string literal or comment referencing 'Vendora' exists in backend/main.mo or backend/migration.mo.",
+        "The backend compiles successfully after the rename."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change any application logic, data models, routes, or feature behavior — this is a rename-only change.",
+    "Do not modify immutable frontend paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui."
+  ],
+  "nonGoals": [
+    "Redesigning the UI or changing visual theme.",
+    "Adding or removing any features.",
+    "Changing backend data structures or migration logic beyond the name string."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

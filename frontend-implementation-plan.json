@@ -1,0 +1,113 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rename platform from 'Vendora' to 'LeeMarket'",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Replace all occurrences of 'Vendora' with 'LeeMarket' across all frontend files including page titles, headings, navigation bars, footers, meta tags, and visible UI text",
+      "acceptanceCriteria": [
+        "No visible instance of 'Vendora' remains anywhere in the UI.",
+        "The browser tab title, header logo/name, and footer all display 'LeeMarket'.",
+        "All page headings and onboarding/welcome text that referenced 'Vendora' now reference 'LeeMarket'."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the <title> tag and any meta tags that reference 'Vendora' to display 'LeeMarket' instead. This ensures the browser tab title shows the correct platform name."
+        },
+        {
+          "path": "frontend/src/components/layout/Header.tsx",
+          "operation": "modify",
+          "description": "Replace all instances of 'Vendora' in the header navigation component with 'LeeMarket'. This includes the logo text, brand name, and any heading or navigation labels that reference the platform name."
+        },
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in the footer component, ensuring the copyright notice, attribution text, and any footer branding display the updated platform name."
+        },
+        {
+          "path": "frontend/src/components/auth/ProfileSetupDialog.tsx",
+          "operation": "modify",
+          "description": "Update any welcome messages, dialog titles, or onboarding text that reference 'Vendora' to use 'LeeMarket' instead. This ensures new users see the correct platform name during profile setup."
+        },
+        {
+          "path": "frontend/src/pages/marketplace/ProductListPage.tsx",
+          "operation": "modify",
+          "description": "Replace any page titles, headings, or descriptive text mentioning 'Vendora' with 'LeeMarket' to maintain consistent branding on the product listing page."
+        },
+        {
+          "path": "frontend/src/pages/marketplace/ShopListPage.tsx",
+          "operation": "modify",
+          "description": "Update page headings, descriptions, or any UI text referencing 'Vendora' to 'LeeMarket' on the shop listing page."
+        },
+        {
+          "path": "frontend/src/pages/marketplace/ShopsListPage.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in any headings, titles, or descriptive text on the shops list page to ensure consistent platform naming."
+        },
+        {
+          "path": "frontend/src/pages/marketplace/ProductDetailPage.tsx",
+          "operation": "modify",
+          "description": "Update any page titles or descriptive text that reference 'Vendora' to display 'LeeMarket' on the product detail page."
+        },
+        {
+          "path": "frontend/src/pages/marketplace/ShopDetailPage.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in page titles or shop-related messaging on the shop detail page."
+        },
+        {
+          "path": "frontend/src/pages/supplier/SupplierDashboardPage.tsx",
+          "operation": "modify",
+          "description": "Update dashboard headings, welcome messages, or any supplier-facing text that references 'Vendora' to use 'LeeMarket' instead."
+        },
+        {
+          "path": "frontend/src/pages/supplier/SupplierOnboardingPage.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in onboarding instructions, form labels, or any text guiding suppliers through shop registration."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminDashboardPage.tsx",
+          "operation": "modify",
+          "description": "Update admin dashboard headings, labels, or any administrative UI text that references 'Vendora' to display 'LeeMarket'."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminSetupPage.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in admin setup instructions, page titles, or guidance text for bootstrapping the first admin account."
+        },
+        {
+          "path": "frontend/src/pages/cart/CartPage.tsx",
+          "operation": "modify",
+          "description": "Update any page titles, headings, or UI text on the cart page that reference 'Vendora' to use 'LeeMarket'."
+        },
+        {
+          "path": "frontend/src/pages/checkout/CheckoutPage.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in checkout page titles, confirmation messages, or any customer-facing text during order placement."
+        },
+        {
+          "path": "frontend/src/pages/orders/OrderHistoryPage.tsx",
+          "operation": "modify",
+          "description": "Update page titles or headings on the order history page that reference 'Vendora' to display 'LeeMarket'."
+        },
+        {
+          "path": "frontend/src/pages/orders/OrderDetailPage.tsx",
+          "operation": "modify",
+          "description": "Replace 'Vendora' with 'LeeMarket' in order detail page titles or any order-related messaging visible to users."
+        },
+        {
+          "path": "frontend/src/pages/notifications/NotificationsPage.tsx",
+          "operation": "modify",
+          "description": "Update notification page titles or any UI text that references 'Vendora' to use 'LeeMarket'."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Search for any app-level constants, comments, or metadata that reference 'Vendora' and replace them with 'LeeMarket'. This ensures consistency across the routing and layout setup."
+        }
+      ]
+    }
+  ]
+}

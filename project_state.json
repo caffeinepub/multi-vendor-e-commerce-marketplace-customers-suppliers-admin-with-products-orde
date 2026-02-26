@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "E-commerce/marketplace platform project, originally named Vendora, renamed to LeeMarket. Includes admin dashboard with role-based access via Internet Identity.",
+  "architectural_notes": [
+    "Admin dashboard accessible at /admin route; admin role granted via Internet Identity principal"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-replace-all-occurrences-of-the-name-vendora-with-leemarket-across-all-frontend-files-including-page-titles-headings-navigation-bars-footers-meta-tags-and-any-visible-ui-text",
+      "title": "Replace all occurrences of the name 'Vendora' with 'LeeMarket' across all frontend files, including page titles, headings, navigation bars, footers, meta tags, and any visible UI text.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Replace all occurrences of 'Vendora' with 'LeeMarket' in backend Motoko source files (main.mo, migration.mo), including any string literals, comments, or identifiers that reference the old platform name.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "LeeMarket",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

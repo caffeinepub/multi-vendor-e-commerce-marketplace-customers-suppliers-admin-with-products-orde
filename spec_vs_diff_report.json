@@ -1,0 +1,23 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T08:40:14.021Z",
+  "summary": "The diff implements REQ-1 (frontend rename) partially — the Header.tsx, AdminSetupPage.tsx, index.html, and frontend-file-summaries.txt all show 'LeeMarket' branding. However, REQ-2 (backend Motoko file renaming in main.mo and migration.mo) is entirely absent from the diff. No backend files were modified.",
+  "missing_requirements": [
+    {
+      "id": "REQ-2",
+      "requirement": "Replace all occurrences of 'Vendora' with 'LeeMarket' in backend Motoko source files (main.mo, migration.mo), including any string literals, comments, or identifiers that reference the old platform name.",
+      "reason": "Neither backend/main.mo nor backend/migration.mo appear in the diff at all. No backend files were modified.",
+      "evidence": []
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.82,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "frontend/src/components/layout/Header.tsx",
+    "frontend/src/pages/admin/AdminSetupPage.tsx",
+    "project_state.json"
+  ]
+}
